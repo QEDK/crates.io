@@ -34,7 +34,7 @@ git2 = "0.13.0"
 flate2 = "1.0"
 semver = { version = "0.10", features = ["diesel", "serde"] }
 url = "1.2.1"
-tar = "0.4.16"
+tar = "0.4.46"
 base64 = "0.12"
 
 openssl = "0.10.13"
